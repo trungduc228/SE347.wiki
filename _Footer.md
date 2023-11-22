@@ -1,0 +1,1 @@
+![Use-case Diagram for Website Shoe Shop](https://res.cloudinary.com/dnqbjgzvp/image/upload/v1700639321/usecase_shoeshop.jpg)
